@@ -1,0 +1,44 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+
+.mm1 {
+    max-width: 1200px;
+    margin: auto;
+    width: 100%;
+    padding: 12px 0;
+    border-top: 1px solid #eee;
+}
+
+.mm2 {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 165px;
+}
+
+.mm3 {
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    font-size: 13px;
+}
+
+.mm4 {
+    background: #24a477;
+    color: white;
+    padding: 10px 22px;
+    border-radius: 25px;
+    font-size: 12px;
+}
