@@ -541,11 +541,10 @@ body {
     color: white;
     font-size: 14px;
 }
-
 .bottomer {
     display: flex;
     justify-content: space-around;
-    padding: 170px 40px 30px;
+    padding: 170px 40px 31px;
 }
 
 .boxes h3 {
@@ -559,7 +558,6 @@ body {
     color: #555;
     margin-bottom: 15px;
 }
-
 .social {
     display: flex;
     gap: 22px;
